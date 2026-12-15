@@ -1,0 +1,7 @@
+node_modules/
+audio/sfx/
+audio/mixed_master.wav
+output.mp4
+__pycache__/
+*.pyc
+.DS_Store
